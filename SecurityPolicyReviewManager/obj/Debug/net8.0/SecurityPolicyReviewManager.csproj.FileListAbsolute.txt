@@ -1,0 +1,14 @@
+C:\Users\Jeff\source\repos\SecurityPolicyReviewManager\SecurityPolicyReviewManager\obj\Debug\net8.0\SecurityPolicyReviewManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jeff\source\repos\SecurityPolicyReviewManager\SecurityPolicyReviewManager\obj\Debug\net8.0\SecurityPolicyReviewManager.AssemblyInfoInputs.cache
+C:\Users\Jeff\source\repos\SecurityPolicyReviewManager\SecurityPolicyReviewManager\obj\Debug\net8.0\SecurityPolicyReviewManager.AssemblyInfo.cs
+C:\Users\Jeff\source\repos\SecurityPolicyReviewManager\SecurityPolicyReviewManager\obj\Debug\net8.0\SecurityPolicyReviewManager.csproj.CoreCompileInputs.cache
+C:\Users\Jeff\source\repos\SecurityPolicyReviewManager\SecurityPolicyReviewManager\bin\Debug\net8.0\SecurityPolicyReviewManager.exe
+C:\Users\Jeff\source\repos\SecurityPolicyReviewManager\SecurityPolicyReviewManager\bin\Debug\net8.0\SecurityPolicyReviewManager.deps.json
+C:\Users\Jeff\source\repos\SecurityPolicyReviewManager\SecurityPolicyReviewManager\bin\Debug\net8.0\SecurityPolicyReviewManager.runtimeconfig.json
+C:\Users\Jeff\source\repos\SecurityPolicyReviewManager\SecurityPolicyReviewManager\bin\Debug\net8.0\SecurityPolicyReviewManager.dll
+C:\Users\Jeff\source\repos\SecurityPolicyReviewManager\SecurityPolicyReviewManager\bin\Debug\net8.0\SecurityPolicyReviewManager.pdb
+C:\Users\Jeff\source\repos\SecurityPolicyReviewManager\SecurityPolicyReviewManager\obj\Debug\net8.0\SecurityPolicyReviewManager.dll
+C:\Users\Jeff\source\repos\SecurityPolicyReviewManager\SecurityPolicyReviewManager\obj\Debug\net8.0\refint\SecurityPolicyReviewManager.dll
+C:\Users\Jeff\source\repos\SecurityPolicyReviewManager\SecurityPolicyReviewManager\obj\Debug\net8.0\SecurityPolicyReviewManager.pdb
+C:\Users\Jeff\source\repos\SecurityPolicyReviewManager\SecurityPolicyReviewManager\obj\Debug\net8.0\SecurityPolicyReviewManager.genruntimeconfig.cache
+C:\Users\Jeff\source\repos\SecurityPolicyReviewManager\SecurityPolicyReviewManager\obj\Debug\net8.0\ref\SecurityPolicyReviewManager.dll
